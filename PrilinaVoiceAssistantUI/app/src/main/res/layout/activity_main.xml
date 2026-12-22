@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#050B1B" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+<ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/prilina_logo" android:contentDescription="Prilina logo"/>
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PRILINA" android:textColor="#F2FAFF" android:textSize="20sp" android:textStyle="bold" android:letterSpacing="0.12"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AUTONOMOUS AI COMPANION" android:textColor="#7D9BBE" android:textSize="9sp"/>
+</LinearLayout>
+<TextView android:id="@+id/connectionBadge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="● LOCAL READY" android:textColor="#64EDE8" android:background="@drawable/soft_button_bg" android:padding="9dp"/>
+</LinearLayout>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:text="VOICE INTERFACE" android:textColor="#8CA8CC" android:textSize="11sp"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Talk to Prilina" android:textColor="#F4F8FF" android:textSize="30sp" android:textStyle="bold" android:layout_marginTop="5dp"/>
+<TextView android:id="@+id/subtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your offline-first AI companion is ready." android:textColor="#91A6C7" android:textSize="14sp" android:layout_marginTop="5dp"/>
+<FrameLayout android:layout_width="match_parent" android:layout_height="300dp" android:layout_marginTop="20dp" android:background="@drawable/panel_bg">
+<ImageView android:layout_width="220dp" android:layout_height="220dp" android:layout_gravity="center" android:src="@drawable/prilina_logo" android:scaleType="fitCenter" android:contentDescription="Prilina neural emblem"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:gravity="center" android:orientation="vertical" android:paddingBottom="20dp">
+<TextView android:id="@+id/stateLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PRILINA IS IDLE" android:textColor="#68EDF1" android:textSize="12sp" android:textStyle="bold"/>
+<com.prilina.voice.WaveformView android:id="@+id/waveform" android:layout_width="230dp" android:layout_height="52dp" android:layout_marginTop="8dp"/>
+</LinearLayout></FrameLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:layout_marginTop="18dp">
+<TextView android:id="@+id/hintText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tap the microphone and start speaking" android:textColor="#A8B9D3" android:textSize="13sp"/>
+<TextView android:id="@+id/micButton" android:layout_width="86dp" android:layout_height="86dp" android:layout_marginTop="16dp" android:background="@drawable/mic_button_bg" android:gravity="center" android:text="🎙" android:textSize="34sp" android:elevation="10dp" android:clickable="true" android:focusable="true"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:text="TAP TO SPEAK" android:textColor="#7D9BBE" android:textSize="10sp"/>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="22dp">
+<TextView android:id="@+id/keyboardButton" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1" android:layout_marginEnd="6dp" android:background="@drawable/soft_button_bg" android:gravity="center" android:text="⌨  Type" android:textColor="#DCEAFF" android:clickable="true" android:focusable="true"/>
+<TextView android:id="@+id/muteButton" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1" android:layout_marginStart="6dp" android:background="@drawable/soft_button_bg" android:gravity="center" android:text="◉  Mute" android:textColor="#DCEAFF" android:clickable="true" android:focusable="true"/>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:layout_marginTop="18dp" android:background="@drawable/panel_bg">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LIVE TRANSCRIPT" android:textColor="#7F9DBF" android:textSize="10sp"/>
+<TextView android:id="@+id/transcriptText" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your conversation will appear here…" android:textColor="#E3EEFF" android:textSize="14sp" android:layout_marginTop="9dp" android:minHeight="42dp"/>
+</LinearLayout>
+<TextView android:id="@+id/endButton" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="16dp" android:background="@drawable/soft_button_bg" android:gravity="center" android:text="End conversation" android:textColor="#FF9DB2" android:clickable="true" android:focusable="true"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:layout_marginTop="18dp" android:text="LOCAL-FIRST  •  PRIVATE  •  YOUR AI" android:textColor="#526987" android:textSize="9sp"/>
+</LinearLayout></ScrollView>
